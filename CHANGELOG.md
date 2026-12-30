@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-21)
+## Unreleased (2026-12-30)
+
+<section class="features">
+
+### Features
+
+-   [`5d5b540`](https://github.com/stdlib-js/stdlib/commit/5d5b540bdcaed2e30ccf7e4acb363a8f2e3e6b47) - add float16 dtype support to `ndarray/slice` [(#15279)](https://github.com/stdlib-js/stdlib/pull/15279)
+
+</section>
+
+<!-- /.features -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`5d5b540`](https://github.com/stdlib-js/stdlib/commit/5d5b540bdcaed2e30ccf7e4acb363a8f2e3e6b47) - **feat:** add float16 dtype support to `ndarray/slice` [(#15279)](https://github.com/stdlib-js/stdlib/pull/15279) _(by Samarth Kolarkar, Athan Reines)_
 -   [`38ed71c`](https://github.com/stdlib-js/stdlib/commit/38ed71c59a49f19f15970e304ad5c9845d02ff2f) - **refactor:** update tests and examples to use accessor APIs _(by Athan Reines)_
 -   [`b85b700`](https://github.com/stdlib-js/stdlib/commit/b85b700a1d17ab443d70df3a52606fb0311dbf0d) - **docs:** improve doctests for ndarray instances in `ndarray/slice` [(#14771)](https://github.com/stdlib-js/stdlib/pull/14771) _(by Aryan Sharma, Athan Reines)_
 -   [`3116666`](https://github.com/stdlib-js/stdlib/commit/3116666b3e530b2e6fb161924ae4c43cdf02905b) - **docs:** correct TSDoc across `ndarray` TypeScript declarations [(#12635)](https://github.com/stdlib-js/stdlib/pull/12635) _(by Philipp Burckhardt, Athan Reines)_
@@ -27,12 +38,13 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan Sharma
 -   Athan Reines
 -   Partha Das
 -   Philipp Burckhardt
+-   Samarth Kolarkar
 
 </section>
 
